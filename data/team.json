@@ -93,6 +93,11 @@
           "name": "Craig Sanders",
           "photo": "craig-sanders.jpg",
           "region": "East"
+        },
+        {
+          "name": "Max Mitcho",
+          "photo": "max-mitcho.jpg",
+          "region": "West"
         }
       ]
     },
