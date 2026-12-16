@@ -71,7 +71,7 @@
         },
         {
           "name": "Stephanie Kapuchuck",
-          "photo": "open-position.jpg",
+          "photo": "stephanie-kapuchuck.jpg",
           "region": "West"
         },
         {
@@ -88,6 +88,11 @@
           "name": "Jessica Sadler",
           "photo": "jessica-sadler.jpg",
           "region": "Midwest"
+        },
+        {
+          "name": "Craig Sanders",
+          "photo": "craig-sanders.jpg",
+          "region": "East"
         }
       ]
     },
