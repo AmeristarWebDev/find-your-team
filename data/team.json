@@ -45,11 +45,6 @@
           "region": "Southeast"
         },
         {
-          "name": "Ellen Henderson",
-          "photo": "ellen-henderson.jpg",
-          "region": "Southeast"
-        },
-        {
           "name": "Clint Stubblefield",
           "photo": "clint-stubblefield.jpg",
           "region": "Central"
@@ -80,11 +75,6 @@
           "region": "West"
         },
         {
-          "name": "Patrick Hattaway",
-          "photo": "patrick-hattaway.jpg",
-          "region": "South Central"
-        },
-        {
           "name": "Katy Gilstrap",
           "photo": "katy-gilstrap.jpg",
           "region": "South Central"
@@ -97,11 +87,6 @@
         {
           "name": "Jessica Sadler",
           "photo": "jessica-sadler.jpg",
-          "region": "Midwest"
-        },
-        {
-          "name": "Angela Price",
-          "photo": "angela-price.jpg",
           "region": "Midwest"
         }
       ]
@@ -157,20 +142,12 @@
       "title": "Market Developer Team - West",
       "people": [
         {
-          "name": "Timothy Algoe",
-          "photo": "timothy-algoe.jpg"
-        },
-        {
           "name": "Peyton McBurnett",
           "photo": "peyton-mcburnett.jpg"
         },
         {
           "name": "Melissa Busch",
           "photo": "melissa-busch.jpg"
-        },
-        {
-          "name": "Sean Russell",
-          "photo": "sean-russell.jpg"
         },
         {
           "name": "Kit Cranford",
